@@ -205,3 +205,22 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Python virtual environment folders
+venv/
+.venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Folder for user-uploaded videos
+uploads/
+
+# Temporary audio files created during processing
+*.wav
+
+# Operating System files
+.DS_Store
+Thumbs.db
